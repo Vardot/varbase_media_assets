@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.2] - 2027-01-01
+### Fixed
+- Mirror the hero picture as in the design. The file is 2.4 MB, before 10.9 MB
+  ([#3621057](https://git.drupalcode.org/project/varbase_media_assets/-/work_items/3621057)).
+- The alternative texts of 12 demo pictures describe the picture
+  ([#3621058](https://git.drupalcode.org/project/varbase_media_assets/-/work_items/3621058)).
+
 ## [1.0.1] - 2026-11-25
 ### Changed
 - Use caret constraints and allow Drupal 11.4 and later and Drupal 12 in Varbase Media Assets recipe ([#3621054](https://git.drupalcode.org/project/varbase_media_assets/-/work_items/3621054)).
@@ -38,7 +45,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - Initial release of the Varbase Media Assets recipe.
 
-[Unreleased]: https://git.drupalcode.org/project/varbase_media_assets/-/compare/1.0.1...1.0.x
+[Unreleased]: https://git.drupalcode.org/project/varbase_media_assets/-/compare/1.0.2...1.0.x
+[1.0.2]: https://git.drupalcode.org/project/varbase_media_assets/-/compare/1.0.1...1.0.2
 [1.0.1]: https://git.drupalcode.org/project/varbase_media_assets/-/compare/1.0.0...1.0.1
 [1.0.0]: https://git.drupalcode.org/project/varbase_media_assets/-/compare/1.0.0-rc1...1.0.0
 [1.0.0-rc1]: https://git.drupalcode.org/project/varbase_media_assets/-/compare/1.0.0-beta1...1.0.0-rc1
