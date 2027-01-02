@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.3] - 2027-01-02
+### Changed
+- Make the demo pictures a much smaller download
+  ([#3621060](https://git.drupalcode.org/project/varbase_media_assets/-/work_items/3621060)).
+
 ## [1.0.2] - 2027-01-01
 ### Fixed
 - Mirror the hero picture as in the design. The file is 2.4 MB, before 10.9 MB
@@ -45,7 +50,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - Initial release of the Varbase Media Assets recipe.
 
-[Unreleased]: https://git.drupalcode.org/project/varbase_media_assets/-/compare/1.0.2...1.0.x
+[Unreleased]: https://git.drupalcode.org/project/varbase_media_assets/-/compare/1.0.3...1.0.x
+[1.0.3]: https://git.drupalcode.org/project/varbase_media_assets/-/compare/1.0.2...1.0.3
 [1.0.2]: https://git.drupalcode.org/project/varbase_media_assets/-/compare/1.0.1...1.0.2
 [1.0.1]: https://git.drupalcode.org/project/varbase_media_assets/-/compare/1.0.0...1.0.1
 [1.0.0]: https://git.drupalcode.org/project/varbase_media_assets/-/compare/1.0.0-rc1...1.0.0
