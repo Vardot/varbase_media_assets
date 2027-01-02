@@ -9,16 +9,16 @@ default:
       target_id: 1
   filename:
     -
-      value: varbase-hero-slide.png
+      value: varbase-hero-slide.webp
   uri:
     -
-      value: 'public://2026-04/varbase-hero-slide.png'
+      value: 'public://2026-04/varbase-hero-slide.webp'
   filemime:
     -
-      value: image/png
+      value: image/webp
   filesize:
     -
-      value: 1606919
+      value: 101694
   status:
     -
       value: true

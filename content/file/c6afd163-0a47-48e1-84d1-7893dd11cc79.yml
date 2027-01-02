@@ -9,16 +9,16 @@ default:
       target_id: 1
   filename:
     -
-      value: varbase-ai-chatbot-overview.png
+      value: varbase-ai-chatbot-overview.webp
   uri:
     -
-      value: 'public://2026-04/varbase-ai-chatbot-overview.png'
+      value: 'public://2026-04/varbase-ai-chatbot-overview.webp'
   filemime:
     -
-      value: image/png
+      value: image/webp
   filesize:
     -
-      value: 380178
+      value: 41400
   status:
     -
       value: true

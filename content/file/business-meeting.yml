@@ -9,16 +9,16 @@ default:
       target_id: 1
   filename:
     -
-      value: business-meeting.png
+      value: business-meeting.webp
   uri:
     -
-      value: 'public://2026-01/business-meeting.png'
+      value: 'public://2026-01/business-meeting.webp'
   filemime:
     -
-      value: image/png
+      value: image/webp
   filesize:
     -
-      value: 1347102
+      value: 53778
   status:
     -
       value: true

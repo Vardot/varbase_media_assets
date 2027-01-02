@@ -18,7 +18,7 @@ default:
       value: image/jpeg
   filesize:
     -
-      value: 2385826
+      value: 1263923
   status:
     -
       value: true

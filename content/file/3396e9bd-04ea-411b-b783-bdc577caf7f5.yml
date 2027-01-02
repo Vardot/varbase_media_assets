@@ -9,16 +9,16 @@ default:
       target_id: 1
   filename:
     -
-      value: varbase-blog-banner.png
+      value: varbase-blog-banner.webp
   uri:
     -
-      value: 'public://2026-05/varbase-blog-banner.png'
+      value: 'public://2026-05/varbase-blog-banner.webp'
   filemime:
     -
-      value: image/png
+      value: image/webp
   filesize:
     -
-      value: 738345
+      value: 52548
   status:
     -
       value: true

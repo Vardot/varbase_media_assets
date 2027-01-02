@@ -33,5 +33,5 @@ default:
       entity: 41a7e408-115b-496a-badc-4413cee20708
       alt: 'Tall glass skyscraper with cloudy sky reflection.'
       title: 'Glass skyscraper reflecting clouds'
-      width: 4096
-      height: 3072
+      width: 2640
+      height: 1980

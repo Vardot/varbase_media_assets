@@ -33,6 +33,6 @@ default:
     -
       alt: Code editor on a laptop screen displaying colorful syntax highlighting
       title: 'Laptop showing code with syntax highlighting'
-      width: 4096
-      height: 2720
+      width: 2640
+      height: 1753
       entity: 88c6d838-bd1e-45a9-b701-618057ca0a7b
